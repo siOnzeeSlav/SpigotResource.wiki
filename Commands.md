@@ -4,7 +4,7 @@
 1. Every command class must implement **ICommand**.
 2. Class must have **Command** annotation.
 3. Methods what are SubCommands must have **Command** annotation.
-4. Inner class (SubCommand Class) must implement **ISubCommand**.
+4. Inner class (SubCommand Class) must implement **ISubCommand** and **Command** annotation.
 
 ### Annotations 
 (_Star is requiement_)
