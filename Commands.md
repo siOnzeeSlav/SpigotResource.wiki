@@ -20,3 +20,14 @@ ISubCommand
 
 ### Usage
 _For usage looks to [Examples](Examples)_
+
+When you writing methods as subcommands, you can write only paramaters what you need.
+
+`@Command(value="remove", usage="/cmd remove <player> <amount>")`
+`void remove(String whatRemove, int amoutOfRemove) {`
+
+`} `
+
+If user enter second parameter as String('123a'), He will got error (123a isn't number)
+If user enter more than two parameters, he receive annotation USAGE message (not for SubCommandClass).
+
