@@ -26,7 +26,7 @@
     public class AdminsCommand implements ISubCommand {
 
         @Override
-        public void actionDefault(String[] args) {
+        void actionDefault(String[] args) {
             
             if(args.length > 0)
                 //Entered incorrect parameter (no add|remove)
@@ -35,12 +35,12 @@
         }
 
         @Command("add")
-        public void addAdmin(String adminName) {
+        void addAdmin(String adminName) {
 
         }
 
         @Command(value = "remove", alias = {"delete"})
-        public void removeAdmin(String adminName) {
+        void removeAdmin(String adminName) {
 
         }
 
