@@ -9,7 +9,7 @@ It's save too much your time. And is it free! Yaay :+1:
 What "api" do for you
 * You don't more need register commands in plugin.yml
 * You don't need register events classes via PluginManager 
-* You can trough debug know on what line you are, (and filename, classname, etc.)
+* You can through debug know on what line you are, (and filename, classname, etc.)
 * More upcoming. (in-dev = Custom configuration parser aka ORM, MySQL Builder, etc.)
 
 ## Guide
