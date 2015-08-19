@@ -1,3 +1,6 @@
+This wiki is outdated, missing here support for Inject and much others things.
+This plugin will have custom website. Markdown is too much low for this.
+
 # SpigotResource
 _It's a easy API for developers!_
 ***
