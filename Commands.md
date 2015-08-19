@@ -5,6 +5,7 @@
 2. Class must have **Command** annotation.
 3. Methods what are SubCommands must have **Command** annotation.
 4. Inner class (SubCommand Class) must implement **ISubCommand** and **Command** annotation.
+5. Inner class (SubCommand Class) must be public!
 
 ### Annotations 
 (_Star is requiement_)
